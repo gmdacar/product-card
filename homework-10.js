@@ -3,20 +3,18 @@ import { productsContent } from "./card_content.js";
 const ProductTemplate = document.getElementById("product-template");
 const ProductList = document.getElementsByClassName("products");
 
-productsContent.forEach((product) => {
+productsContent.forEach((card) => {
   const productClone = ProductTemplate.content.cloneNode(true);
-  productClone.querySelector(".card_image").src = product.imgSrc;
-  productClone.querySelector(".card_image").alt = product.imgAlt;
-  productClone.querySelector(".card_name").textContent = product.name;
+  productClone.querySelector(".card_image").src = card.imgSrc;
+  productClone.querySelector(".card_image").alt = card.imgAlt;
+  productClone.querySelector(".card_name").textContent = card.name;
   productClone.querySelector(".card_description").textContent =
-    product.description;
-  const compounds = productClone.querySelector(".compound_list").querySelectorAll
+    card.description;
+  const compounds = productClone.querySelectorAll(".compound_list li");
 
-  for (let compound of compounds):
-    
+  card.compound.forEach((element, index) => {
+    compounds[index].textContent = element;
+  });
 
-
-
-  
   console.log(productClone);
 });
