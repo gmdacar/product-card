@@ -1,7 +1,7 @@
 import { productsContent } from "./card_content.js";
 
 const ProductTemplate = document.getElementById("product-template");
-const ProductList = document.getElementsByClassName("products");
+const ProductList = document.querySelector(".products");
 
 productsContent.forEach((card) => {
   const productClone = ProductTemplate.content.cloneNode(true);
@@ -15,6 +15,12 @@ productsContent.forEach((card) => {
   card.compound.forEach((element, index) => {
     compounds[index].textContent = element;
   });
+  productClone.querySelector(".price_value").textContent = card.price;
 
+  ProductList.appendChild(productClone);
   console.log(productClone);
+});
+
+const ProductsArray = productsContent.reduce(function (array, card) {
+  return [...array, card];
 });
