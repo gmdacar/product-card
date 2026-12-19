@@ -28,7 +28,6 @@ function renderCard(card) {
   productClone.querySelector(".price_value").textContent = card.price;
 
   ProductList.appendChild(productClone);
-  console.log(productClone);
 }
 
 for (let i = 0; i < count; i++) {

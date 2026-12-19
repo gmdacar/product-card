@@ -139,3 +139,15 @@ body {
 .blue_button {
   background-color: blue;
 }
+
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  background-color: #3a3a3a;
+  padding-left: 84px;
+  padding-top: 85px;
+}
+
+.general {
+}
