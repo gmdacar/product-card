@@ -143,11 +143,14 @@ body {
 .footer {
   display: flex;
   justify-content: center;
-  gap: 45px;
+  flex-direction: column;
   background-color: #3a3a3a;
   padding-left: 84px;
   padding-top: 85px;
 }
 
-.general {
+.top {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
 }
