@@ -192,8 +192,8 @@ body {
   font-weight: normal;
   font-size: 24px;
   color: #ffffff;
-  margin-top: 0;
-  margin-bottom: 0px;
+  margin-top: 0px;
+  margin-bottom: 13px;
 }
 
 .fast-links_title {
@@ -220,4 +220,27 @@ body {
   color: #ffffff;
   margin-top: 0;
   margin-bottom: 0px;
+}
+
+.form {
+  background-color: #ffffff;
+  width: 477px;
+  height: 61px;
+  border-radius: 10px;
+}
+
+.form_input {
+  border: 0px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-left: 36px;
+  margin-top: 22px;
+}
+
+.form_submit {
+  border: 0px;
+  background-color: #ffffff;
+  font-size: 18px;
+  margin-left: 36px;
+  margin-top: 22px;
 }
